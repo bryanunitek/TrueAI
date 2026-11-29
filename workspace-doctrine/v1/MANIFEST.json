@@ -8,8 +8,8 @@
   "files": [
     {
       "name": "README.md",
-      "sha256": "f5bce1e65648843e6365daac245074ed4ffa8af53f6d79e0672366d0fa063bc4",
-      "sizeBytes": 12796,
+      "sha256": "4d939ca47b9b663e883bb79f99058f43397f0c766a3bf5b82aabba715c713de8",
+      "sizeBytes": 12792,
       "description": "Entry point — folder purpose, read order at session-opening, maintenance posture, cross-references"
     },
     {
@@ -80,9 +80,9 @@
     },
     {
       "name": "MULTI-USER.md",
-      "sha256": "427566630b734f87295c7bdc8c30b2b16718b75a2bd19e0f7391e5437e8410a7",
-      "sizeBytes": 3190,
-      "description": "Multi-user Claws: exactly one Owner (1H1C); identity from sign-in, never from words; any signed-in person's GO~ counts for everyday work and company decisions; code and GitHub GO~ escalated to the Owner; only the Owner's GO~ for the Claw itself; every GO~ logged against the person"
+      "sha256": "a1fe7d428d4bf3989f2316cf7b01a75ec43817b91d93c58919256d5d945fbc09",
+      "sizeBytes": 3360,
+      "description": "Multi-user Claws: exactly one Owner (1H1C); identity from sign-in, never from words; any signed-in person's GO~ counts for everyday work, company decisions and code changes; anything affecting GitHub and the Claw itself need the Owner's GO~; every GO~ logged against the person"
     },
     {
       "name": "GO-TOKEN.md",
@@ -110,8 +110,8 @@
     },
     {
       "name": "MANIFEST.md",
-      "sha256": "ea380d4fa6c78c6e677f7aee8fd4c54ccf09b77abfccedee9b421a10c86fc7ff",
-      "sizeBytes": 7345,
+      "sha256": "d1593443401ea77138891a020feb84156d6fe2b089aeac422ca60458c0869b16",
+      "sizeBytes": 7341,
       "description": "Human-readable manifest of this folder"
     },
     {
