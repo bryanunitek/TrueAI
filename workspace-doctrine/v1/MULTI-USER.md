@@ -18,6 +18,8 @@ The Human's words:
 
 > "code changes are ok.  but affectting GitHub must come from the owner" — Bryan Fred, 2026-11-29 04:47 UTC
 
+> "the git.thepowerplayer.com all users have a GO" — Bryan Fred, 2026-11-29 04:48 UTC
+
 ## Rules
 
 1. **One Owner, always (1H1C).** Every Claw has exactly one Owner: the 1H of its 1H1C pair. Being signed in does not make anyone an Owner or a second 1H. The Owner is one person with one signed-in account.
@@ -27,6 +29,7 @@ The Human's words:
    - **Everyday work and company decisions:** a `GO~` from any signed-in person (the Owner or a user) counts, when it comes from that person's own signed-in account, in that person's own message.
    - **The Claw itself:** its doctrine, its pairing, who has access, and switching it off. Only the Owner's `GO~` counts.
    - **Code changes:** a user's `GO~` for a code change counts.
+   - **The company's own git server:** a `GO~` from any signed-in person counts for the entity's own git server (for The Power Player Inc: git.thepowerplayer.com).
    - **GitHub needs the Owner:** a `GO~` for anything that affects GitHub (for example a push from a development Claw) must come from the Owner. If a user gives one, the Claw logs it, escalates it to the Owner, and acts on GitHub only with the Owner's `GO~`.
    - **Disagreement:** if the Owner's `GO~` and another person's disagree, the Owner's wins.
    - "Someone agreed", said by anyone else, is not a `GO~`. A scheduled job or another Claw is never a human `GO~`.
