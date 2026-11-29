@@ -8,8 +8,8 @@
   "files": [
     {
       "name": "README.md",
-      "sha256": "6a1f6ef31067b3e1faa24ab40d52f128eb7586507136d372e82deb5e9d777c21",
-      "sizeBytes": 11912,
+      "sha256": "0169a372b8dbd48664d9d29190131196b8da2ef38242a4e019d45999e294c3ec",
+      "sizeBytes": 12287,
       "description": "Entry point — folder purpose, read order at session-opening, maintenance posture, cross-references"
     },
     {
@@ -73,6 +73,12 @@
       "description": "Standard scheduled jobs per Claw role; names, schedules, silence rule, Sanity-Check self-repair"
     },
     {
+      "name": "STATUS-REPORT.md",
+      "sha256": "1d6d4a3432cb1b79ce93c773f38ee941f1db2c85ffb99a195253f272a3c5722c",
+      "sizeBytes": 2298,
+      "description": "The one status report template every Claw uses when the Human asks for its status; nine fixed sections, same order, every Claw, every time"
+    },
+    {
       "name": "GO-TOKEN.md",
       "sha256": "c4e89dbd2656820760ec8583544865cef1aa5930eff6756072747f941fa71d2d",
       "sizeBytes": 10377,
@@ -98,8 +104,8 @@
     },
     {
       "name": "MANIFEST.md",
-      "sha256": "eb6ceaccb45d78ff7977fdaf2bb55b22d5541c45f9ebcff5f730abfd30dd56e7",
-      "sizeBytes": 6461,
+      "sha256": "50739c4b0e8acc5d8f9f2594e16d55e07d91960a632c4b208c616e9e2c3ad9b1",
+      "sizeBytes": 6836,
       "description": "Human-readable manifest of this folder"
     },
     {
