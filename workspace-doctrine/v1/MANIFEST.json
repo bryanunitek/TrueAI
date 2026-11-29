@@ -74,8 +74,8 @@
     },
     {
       "name": "STATUS-REPORT.md",
-      "sha256": "1d6d4a3432cb1b79ce93c773f38ee941f1db2c85ffb99a195253f272a3c5722c",
-      "sizeBytes": 2298,
+      "sha256": "7ea754dca511a9d8a123e03f83aefcc1968a77d600097848e5d4b030fce1ff8b",
+      "sizeBytes": 2754,
       "description": "The one status report template every Claw uses when the Human asks for its status; nine fixed sections, same order, every Claw, every time"
     },
     {

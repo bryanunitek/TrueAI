@@ -10,6 +10,8 @@ The Human's words:
 
 > "I expect consistency on all claws on TrueAI when I ask "What is your Status"" — Bryan Fred, 2026-11-29 04:08 UTC
 
+> "the QA Claw is missing its ID at the top like ThePowerPlayer Claw provides..." — Bryan Fred, 2026-11-29 04:39 UTC
+
 ## When it applies
 
 Whenever the Human asks for the Claw's status, in any wording: "What is your status", "status", "give me your status" and similar.
@@ -20,10 +22,13 @@ Whenever the Human asks for the Claw's status, in any wording: "What is your sta
 2. **Full report.** Every section is always present. If a section has nothing in it, it says **none**. If something was not checked, it says **not checked**. Nothing is left out silently.
 3. **Live, not remembered.** Each fact is checked at the time of the report. Each line is marked **(checked)** or **(not checked)**.
 4. **Plain English.** Short lines. No secret values, ever.
+5. **ID line at the top.** The report starts with the Claw's ID line: `{<Technical Name> (the <Claw name>)}`, for example `{uk-unicoreclaw-001-thepowerplayer (the ThePowerPlayer Claw)}`. Every other reply to the Human starts with the same ID line, so the Human can always tell which Claw wrote it.
 
 ## The template
 
 ```
+{<Technical Name> (the <Claw name>)}
+
 STATUS — <Claw Technical Name> — <YYYY-MM-DD HH:MM> UTC
 
 1. Who
