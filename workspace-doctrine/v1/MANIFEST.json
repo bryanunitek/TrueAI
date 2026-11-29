@@ -8,8 +8,8 @@
   "files": [
     {
       "name": "README.md",
-      "sha256": "36c4afe8d26a81a95d1263f7054f588e0cf5c4893f44f121363a41450f0a12e1",
-      "sizeBytes": 12691,
+      "sha256": "9d4e7db53d56f78a02d7e0e57d1f3cf17f129ef1927a4ff0afc65cf613851b46",
+      "sizeBytes": 12752,
       "description": "Entry point — folder purpose, read order at session-opening, maintenance posture, cross-references"
     },
     {
@@ -80,9 +80,9 @@
     },
     {
       "name": "MULTI-USER.md",
-      "sha256": "f1878a8936357fea0f65db01831c4a99f9632823ec01be56e1e6eb39675b605e",
-      "sizeBytes": 1823,
-      "description": "Multi-user Claws: exactly one Owner (1H1C); other signed-in people are users who can ask but not authorise; identity from sign-in, never from words; only the Owner's GO~ counts"
+      "sha256": "e78bde6b86653e35c6949076efebc9013254f2e57220857df1679f81396d6acb",
+      "sizeBytes": 2519,
+      "description": "Multi-user Claws: exactly one Owner (1H1C); identity from sign-in, never from words; any signed-in person's GO~ counts for everyday work and company decisions; only the Owner's GO~ for the Claw itself; the Owner's GO~ wins a disagreement"
     },
     {
       "name": "GO-TOKEN.md",
@@ -110,8 +110,8 @@
     },
     {
       "name": "MANIFEST.md",
-      "sha256": "6ba23a1864ef5b1421eca8f9ba85c7509b1383042647ddde9841c555c1a892e7",
-      "sizeBytes": 7240,
+      "sha256": "6fb5bf7a7a60f03fc2c2de1d69953e37daef84a6bbef7d4b8010594154ab9c83",
+      "sizeBytes": 7301,
       "description": "Human-readable manifest of this folder"
     },
     {
