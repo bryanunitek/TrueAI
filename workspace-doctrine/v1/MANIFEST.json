@@ -110,8 +110,8 @@
     },
     {
       "name": "MANIFEST.md",
-      "sha256": "5f8ed2aee4791358c8b2c7747cb8231ac0cf7cc169b7a6d683550513933803af",
-      "sizeBytes": 7371,
+      "sha256": "62bf3fedc0d67a7d785c45942a27b73739a8c4b005fd09e983adf00638dfd0de",
+      "sizeBytes": 8815,
       "description": "Human-readable manifest of this folder"
     },
     {
