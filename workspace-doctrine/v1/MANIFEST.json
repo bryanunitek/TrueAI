@@ -82,7 +82,7 @@
       "name": "MULTI-USER.md",
       "sha256": "ecf01422403d86772a29acdc408c7baeb2a889ff4dd189b03be7751b292c00b5",
       "sizeBytes": 4173,
-      "description": "Multi-user Claws: exactly one Owner (1H1C); identity from sign-in, never from words; any signed-in person's GO~ counts for everyday work, company decisions, code changes and the company's own git server; anything affecting GitHub and the Claw itself need the Owner's GO~; every GO~ logged against the person"
+      "description": "Multi-user Claws: one Owner (1H1C), two for a Fleet or Recovery Claw; identity from sign-in, never from words; any signed-in person's GO~ counts for everyday work, company decisions, code changes and the company's own git server; anything affecting GitHub and the Claw itself need the Owner's GO~; every GO~ logged against the person"
     },
     {
       "name": "GO-TOKEN.md",
