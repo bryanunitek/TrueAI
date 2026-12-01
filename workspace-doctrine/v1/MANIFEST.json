@@ -119,6 +119,30 @@
       "sha256": "SELF-REFERENTIAL: this file's own hash is the git-tracked SHA; verify via git log -1 --format=%H -- MANIFEST.json",
       "sizeBytes": null,
       "description": "Machine-parseable manifest with SHA-256 hashes (this file)"
+    },
+    {
+      "name": "ASSISTANT-ROLE.md",
+      "sha256": "9a0fbfa46484f162ff650d9af7d0e4da87b3be8d8488b33f2b50e17dcc9f999f",
+      "sizeBytes": 12439,
+      "description": "The Business + Personal Assistant role (Layer 2): what an assistant Claw paired with a person does and does not do"
+    },
+    {
+      "name": "SAY-THIS.md",
+      "sha256": "86a1b97119765cdf791384c3e9ab485a3a98fc4a79362bd99ec14664f3d8d6de",
+      "sizeBytes": 3281,
+      "description": "Copy-and-paste chat starters for the paired human: reminders, scheduled jobs and everyday requests"
+    },
+    {
+      "name": "onboard.sh",
+      "sha256": "4deb4c2ba73671896b7774bb6a2d967fbb1082018cba854f168418e8b7f7e071",
+      "sizeBytes": 6625,
+      "description": "One-command Claw onboarding script, run once on the Claw's own host with pre-staged credentials; never prints a secret"
+    },
+    {
+      "name": "skills/code-name-compliance-check/SKILL.md",
+      "sha256": "711cd05e9bd946a44ad6e32d19583b1abde3a211a6afe3319a86efe687ed8daa",
+      "sizeBytes": 2764,
+      "description": "Skill: check a document or repository against CODE-NAME-COMPLIANCE.md before it is published"
     }
   ]
 }
