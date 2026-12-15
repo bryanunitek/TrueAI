@@ -14,6 +14,7 @@ Every TrueAI-aligned Claw carries the same scheduled jobs for its role. This fil
 | `doctrine-freshness-<project>` | monthly, 1st, 04:30 | agent turn | [`FALLBACK-AND-FRESHNESS.md`](FALLBACK-AND-FRESHNESS.md) |
 | `sanity-check-<project>` | monthly, 1st, 06:30 | agent turn | [`BOOK-OBLIGATION.md`](BOOK-OBLIGATION.md) — Recurring Sanity Checks |
 | `annual-reconfirm-<project>` | yearly, 09:00 on the pairing anchor date | agent turn | [`BOOK-OBLIGATION.md`](BOOK-OBLIGATION.md) — Fixed-anchor annual re-confirmation |
+| `inbox-check-<project>` | daily 08:00 | agent turn | This file — Inbox and Outbox |
 
 Every Claw uses the same names and the same times. The only per-Claw value is the anchor date of the annual re-confirmation.
 
@@ -23,6 +24,7 @@ Every Claw uses the same names and the same times. The only per-Claw value is th
 |---|---|
 | `heartbeat-main` | daily 00:00 |
 | `Memory Dreaming Promotion` | daily 03:00 |
+| `inbox-check-<project>` | daily 08:00 |
 
 A Level 3 Claw carries no Book, no foundation clones and no doctrine freshness job.
 
@@ -32,8 +34,23 @@ A Level 3 Claw carries no Book, no foundation clones and no doctrine freshness j
 |---|---|
 | `heartbeat-main` | daily 00:00 |
 | `Memory Dreaming Promotion` | daily 03:00 |
+| `inbox-check-<project>` | daily 08:00 |
 
 A Thinker has no Book and no pairing of its own. Its overseer carries the foundation, freshness, Sanity Check and re-confirmation jobs for the pair.
+
+## Inbox and Outbox — every Claw, every level
+
+Every Claw has two folders in its workspace, created when the Claw is created:
+
+| Folder | What goes in it | Who writes | Who reads |
+|---|---|---|---|
+| `inbox/` | Messages and documents for this Claw | The Fleet Claw, the Claw's overseer, or its 1H | This Claw, every day |
+| `outbox/` | Messages from this Claw for the Fleet Claw or its 1H | This Claw | The Fleet Claw, every day |
+
+1. **File names.** `YYYY-MM-DD-HHMM-<from>-<subject>.md` (UTC). One message per file. Attachments sit next to the message with the same prefix.
+2. **The daily inbox check.** `inbox-check-<project>` runs once a day at 08:00 UTC. The Claw reads every new file in `inbox/`, acts on it within its authority, writes the result in its memory (and its Book, if it has one), and moves the file to `inbox/done/`. Anything that needs its 1H's decision is raised at the next heartbeat. A message never sits unread for more than one day.
+3. **The Fleet Claw reads every outbox.** The Fleet Claw's own `inbox-check-<project>` also reads the `outbox/` of every Claw it manages, once a day, and moves each handled file to that Claw's `outbox/sent/`.
+4. **A Claw built without both folders and the daily check is not AI-compliant.** The Sanity Check re-creates missing folders and the missing job (rule 3 below).
 
 ## Rules that apply to every job in the set
 

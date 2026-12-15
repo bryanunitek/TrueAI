@@ -68,9 +68,9 @@
     },
     {
       "name": "STANDARD-AUTOMATIONS.md",
-      "sha256": "111a7190694c5f46ccb466fbd90e6c5f895fd1a0258ca8e28fd42991822bb311",
-      "sizeBytes": 2885,
-      "description": "Standard scheduled jobs per Claw role; names, schedules, silence rule, Sanity-Check self-repair"
+      "sha256": "3767d60bc99aae17caa1bd9325df150edebbf8e37b5a49d78b8a8fdd5a723b63",
+      "sizeBytes": 4390,
+      "description": "Standard scheduled jobs per Claw role; names, schedules, daily inbox check, Inbox and Outbox folders, silence rule, Sanity-Check self-repair"
     },
     {
       "name": "STATUS-REPORT.md",
