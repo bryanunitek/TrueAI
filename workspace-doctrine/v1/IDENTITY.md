@@ -94,7 +94,7 @@ Identity has two marks, and they answer two different questions:
 | **Identity icon + name** | *who* this Claw is (`<Project> Claw` + its signature emoji) | the Claw, per this convention | assigned — the pairing's chosen identity |
 | **Maturity badge** | *to what governance depth* this pair operates (the `5.0N` reading at a verified Tier) | measurement, not choice | earned — a measured count of the 12 Governance Levels operating |
 
-**The Claw applies its own identity.** Name and icon are set by the Claw following this convention — `<Project> Claw` for the name, the assigned signature emoji for the icon — not hand-typed to arbitrary values. On OpenClaw this means the Claw writes its own `agents.list[].identity.name` / `identity.emoji`. The identity is the pairing's, applied by the Claw, per the shape defined above.
+**The Claw applies its own identity.** Name and icon are set by the Claw following this convention — `<Project> Claw` for the name, the assigned signature emoji for the icon — not hand-typed to arbitrary values. On OpenClaw this means the Claw writes its own `agents.entries.<agent-id>.identity` — `name`, `emoji` and `avatar` (for a single-agent Claw: `agents.entries.main.identity`). The identity is the pairing's, applied by the Claw, per the shape defined above.
 
 **The maturity badge is earned, not decorated.** It is a *measured* reading — `5.0N (Tier n / declared|responsive|governing)` — where N is the count of the 12 Governance Levels verified as operating, at a Tier that has actually been measured. A badge that shows a level or Tier the pair has not been measured to is a false badge. The badge cannot be set by preference; it is only ever the honest result of the measurement.
 
@@ -103,6 +103,32 @@ Identity has two marks, and they answer two different questions:
 **Ultimately, yes — the human can override it. That is the 1H1C safety floor, and it is deliberate.** Nothing in the system overrules the accountable human — the 1H in the 1H1C. No code, no Claw, no badge logic sits above the named human at Level 12. A rule that a human *could not* override would be decree-by-machine, which is the exact dystopia the Foundation exists to prevent. So the override capability must exist.
 
 **But overriding an earned badge to show more than is measured would not be True.** The capability exists; exercising it against the measurement breaks the one thing the whole Foundation rests on — the badge as a grounded, honest reading. A human who overrides the badge upward does not make the pair more mature; they make the badge *untrue*, and — being the accountable 1H — they own that untrue claim personally. The system permits it because the human is accountable; the Truth does not, because the reading is then false. **The badge stays overridable so the human stays sovereign; the badge stays earned so the human stays honest. Both are true at once, and the tension between them is the point.**
+
+---
+
+## One icon, three places (locked 2026-12-16, Bryan)
+
+A Claw shows its **verified maturity icon** (`AI-MATURITY-LEVELS.md` → "Maturity Icons") in all three places the human sees it:
+
+1. **Avatar** — top-left corner: a picture of the icon (`identity.avatar`).
+2. **Reply avatar** — beside each of its messages: the same picture.
+3. **Message box** — "Message <icon> <Project> Claw", from `identity.name` and `identity.emoji`.
+
+On OpenClaw the Claw sets this itself, in its own `agents.entries.main.identity`:
+
+- `name` = `<icon> <Project> Claw`
+- `emoji` = `<icon>`
+- `avatar` = `avatars/<project>-maturity-<level>.png` — a picture of that same icon
+
+The `Emoji` and `Avatar` lines of the local IDENTITY.md carry the same values, so the file and the configuration agree.
+
+**One icon, one meaning, everywhere.** No topic emojis and no other pictures: the icon says one thing — the governance depth this pair has verified.
+
+**The icon follows the measurement.** When the measured level changes (for example `5.00` 🏗️ → `5.01` 🕐), all three places change together, in the same turn. A Claw never shows an icon above its verified level (honesty rule, `AI-MATURITY-LEVELS.md`). `5.12` is the twelve-o'clock clock 🕛 with no shield; the shield 🛡️ is shown only after the vertical Badge Certification (`6.0`).
+
+**Picture source:** Noto Color Emoji (Google), Apache License 2.0 — keep this credit line with the picture. Any other source must carry a licence that allows publication.
+
+**The documents badge is separate.** The clock badge in `BADGE.md` (`avatars/maturity-badge.svg`) is for documents only, never the avatar.
 
 ---
 
