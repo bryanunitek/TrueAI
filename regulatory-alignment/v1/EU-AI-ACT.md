@@ -23,12 +23,28 @@ amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013,
 |---|---|
 | 2 February 2025 | Chapter I (subject matter, scope, definitions) + Chapter II (prohibited AI practices, Article 5) |
 | 2 August 2025 | Chapter V (general-purpose AI models, Articles 51-56) + governance, penalties (Chapter XII), Member State notifications |
-| 2 August 2026 | The remainder of the Regulation, in particular Chapter III (high-risk AI systems, Articles 6-49) |
-| 2 August 2027 | High-risk AI systems already on the market before 2 August 2026 (Article 111) |
+| 2 August 2026 | The remainder of the Regulation (incl. transparency rules, Article 50; AI Office + Member State enforcement), except the high-risk rules below |
+| 2 December 2026 | "Prohibition 9", a new prohibited practice added by the AI Omnibus |
+| 2 August 2027 | GPAI models placed on the market before 2 August 2025 must comply |
+| 2 December 2027 | High-risk AI systems in Annex III areas (e.g. biometrics, critical infrastructure, education, employment, migration/asylum/border control, administration of justice) |
+| 2 August 2028 | High-risk AI systems embedded in regulated products (Annex I, e.g. lifts, toys) |
 
-As of this document's authoring date the Regulation is in force; prohibited
-practices and GPAI obligations are operational; high-risk obligations enter
-operation 2 August 2026.
+**Refreshed 2026-12-28 (UniCORE Claw, Bryan GO~ 2026-12-28 14:58 UTC).** The
+**AI Omnibus** (Digital Omnibus on AI, part of the Commission's Digital
+Package on Simplification) **entered into force on 27 July 2026**. It moved
+the high-risk dates from 2 August 2026 to 2 December 2027 (Annex III) and
+2 August 2028 (Annex I), and added Prohibition 9 from 2 December 2026.
+Sources: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+and https://digital-strategy.ec.europa.eu/en/library/digital-omnibus-ai-regulation-proposal
+(both read 2026-12-28). The exact wording of Prohibition 9 and the Omnibus
+Official Journal reference are UNVERIFIED here; read them before relying on
+them for a deployment.
+
+As of 2026-12-28: the Regulation is generally applicable (from 2 August
+2026); prohibited practices, AI literacy, GPAI and transparency obligations
+are operational; high-risk obligations start 2 December 2027 (Annex III).
+For UniCORE Law: "administration of justice" is an Annex III area, so the
+2 December 2027 date is the one that matters for legal deployments.
 
 ## Provisions in scope and how the corpus fulfils each
 

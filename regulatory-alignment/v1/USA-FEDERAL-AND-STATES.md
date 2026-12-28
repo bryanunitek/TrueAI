@@ -16,6 +16,16 @@ applicable framework is:
   American Leadership in Artificial Intelligence". Revoked Executive Order
   14110 (October 2023) and reframed federal AI policy toward
   pro-innovation orientation.
+- **Executive Order 14365 (December 2025)** — "Ensuring a National Policy
+  Framework for Artificial Intelligence". Sets a policy of a minimally
+  burdensome national AI framework, sets up a Department of Justice AI
+  Litigation Task Force to challenge State AI laws that conflict with it, and
+  asks Congress for a national standard that pre-empts conflicting State laws.
+  Until that standard exists, State laws (Colorado, California, Texas,
+  Illinois, NYC) still apply, but some may be challenged.
+  Source: https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/
+  (read 2026-12-28). Outcomes of any Task Force challenges: UNVERIFIED.
+  _Refreshed 2026-12-28 by the UniCORE Claw (Bryan GO~ 14:58 UTC)._
 - **OMB Memorandum M-25-21** (April 2025) — "Accelerating Federal Use of AI
   through Innovation, Governance, and Public Trust". Replaced M-24-10.
   Applies to federal agencies' use of AI.
@@ -198,7 +208,10 @@ HIPAA accuracy implications.
 ### Colorado AI Act (SB 24-205) — duties on developers and deployers of
 high-risk AI systems
 
-In force February 2026. Defines "high-risk AI system" as one that makes or
+In force 30 June 2026 (moved from 1 February 2026 by SB25B-004, Colorado
+2025 extraordinary session; https://leg.colorado.gov/bills/sb25b-004, read
+2026-12-28). Whether later Colorado sessions changed it again is UNVERIFIED.
+Defines "high-risk AI system" as one that makes or
 is a substantial factor in making a consequential decision. Requires:
 developers to provide documentation and impact statements; deployers to
 implement risk management programs and conduct impact assessments;

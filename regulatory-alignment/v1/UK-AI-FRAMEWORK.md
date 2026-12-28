@@ -36,6 +36,15 @@ model. The applicable framework is:
 - **Data Protection and Digital Information Bill** / **Data (Use and
   Access) Bill** — proposed amendments to UK GDPR; relevant Article 22
   amendments under consideration.
+- **Data (Use and Access) Act 2025** (2025 c. 18) — amends the UK GDPR and
+  the Data Protection Act 2018, including the rules on automated
+  decision-making. Read it with the ICO guidance for any AI that makes or
+  supports decisions about people. Source:
+  https://www.legislation.gov.uk/ukpga/2025/18/contents (read 2026-12-28).
+  Commencement dates of each part: UNVERIFIED here; check before relying on
+  a specific provision. Statutory AI-specific legislation in the UK: still
+  none confirmed as of 2026-12-28.
+  _Refreshed 2026-12-28 by the UniCORE Claw (Bryan GO~ 14:58 UTC)._
 - **Online Safety Act 2023** — applies to AI-generated content insofar as
   user-to-user services or search services within scope.
 - **Equality Act 2010** — applies to discriminatory outcomes of AI systems
