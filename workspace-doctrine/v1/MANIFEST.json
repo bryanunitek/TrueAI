@@ -8,8 +8,8 @@
   "files": [
     {
       "name": "README.md",
-      "sha256": "82df5d2c3cf35881ba4e99423884408ea9fa974e3e1a89bb8618d414ee89f918",
-      "sizeBytes": 12822,
+      "sha256": "fc52297430867f729f2639469a59a06d5f6c9d5fec238ccdebc8cf0e69982b1b",
+      "sizeBytes": 13337,
       "description": "Entry point — folder purpose, read order at session-opening, maintenance posture, cross-references"
     },
     {
@@ -109,9 +109,15 @@
       "description": "Code name compliance (a law): code names only when the 1H says so; from the 1H only; clients and vendor products only; Unitek keeps real names; code name change only; fix at tip; never commit or pass a mapping"
     },
     {
+      "name": "SEEN-NOT-INFERRED.md",
+      "sha256": "46d0c851337182e808810e910ff739910f1044b81b166562c32cd6f253442a98",
+      "sizeBytes": 3516,
+      "description": "Seen, not inferred (a law): describe an image only after opening it in the same turn; every statement about it starts 'Opened: <file> at <HH:MM> UTC'; no line = not seen; NOT OPENED when it did not load; never describe a screen from the code or from what is expected"
+    },
+    {
       "name": "MANIFEST.md",
-      "sha256": "62bf3fedc0d67a7d785c45942a27b73739a8c4b005fd09e983adf00638dfd0de",
-      "sizeBytes": 8815,
+      "sha256": "356d2d119d1702356d5f543d59b27004100bb3c71efe543564ab62b9ea54df17",
+      "sizeBytes": 9330,
       "description": "Human-readable manifest of this folder"
     },
     {
